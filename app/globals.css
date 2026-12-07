@@ -48,13 +48,19 @@ a.game-category:hover, .main-nav a:hover { color: var(--text); }
 .intro h1 em { color: var(--accent); font-weight: inherit; }
 .intro p { color: var(--muted); }
 .game-grid { display: grid; grid-template-columns: minmax(0, 1.72fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
-.catalog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.catalog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .catalog-card { overflow: hidden; background: var(--panel); border: 1px solid var(--border); border-radius: 16px; transition: border-color .18s, background-color .18s; }
 .catalog-card:hover { border-color: #72984d; background: #17291e; }
 .catalog-art { position: relative; display: grid; place-items: center; height: clamp(150px, 19vw, 225px); overflow: hidden; border-bottom: 1px solid var(--border); }
 .catalog-penaltis .catalog-art { background: radial-gradient(ellipse at 50% 86%, #356a4c, #172f26 62%, #14241e); }
 .catalog-ruleta .catalog-art { background: repeating-radial-gradient(ellipse at 72% 65%, transparent 0 30px, #c3f66c13 31px 32px), linear-gradient(105deg, #1c392c, #2b563c); }
 .catalog-bingo .catalog-art { background: repeating-linear-gradient(135deg, #c7f49710 0 1px, transparent 1px 24px), radial-gradient(ellipse at 70% 70%, #436a46, #183328 67%); }
+.catalog-stop-futbolero .catalog-art { background: repeating-linear-gradient(0deg, transparent 0 21px, #efd88816 22px 23px), radial-gradient(ellipse at 65% 75%, #535032, #243426 67%); }
+.catalog-stop-futbolero .catalog-icon { color: #f7de8c; }
+.catalog-stop-tiles { display: flex; align-items: center; gap: 13px; margin: 10px 0 0 13%; }
+.catalog-stop-tiles span { display: grid; place-items: center; width: clamp(54px, 10vw, 95px); aspect-ratio: 1; transform: rotate(-15deg); border: 1px solid #f7df8b; border-radius: 12px; color: #2b2a15; background: #f6db7d; box-shadow: 0 6px #a78955, 3px 15px 22px #0d1910a0; font: 900 clamp(2.7rem, 6vw, 5rem)/1 var(--font-display); }
+.catalog-stop-tiles span:nth-child(2) { z-index: 1; transform: translateY(-13%) rotate(7deg); background: #f9e8a6; }
+.catalog-stop-tiles span:nth-child(3) { transform: translateY(17%) rotate(17deg); background: #cfeb9d; border-color: #e0f9b1; box-shadow: 0 6px #83a45d, 3px 15px 22px #0d1910a0; }
 .catalog-icon { position: absolute; top: 15px; left: 15px; display: grid; place-items: center; width: 40px; aspect-ratio: 1; background: #10251bd9; border: 1px solid #819c795c; border-radius: 8px; color: var(--accent); }
 .catalog-goal { position: absolute; width: 58%; height: 60%; bottom: 12%; left: 24%; border: clamp(3px, .65vw, 8px) solid #ccdbce; border-bottom-width: 2px; border-radius: 7px 7px 0 0; transform: perspective(385px) rotateY(-19deg) rotateZ(-5deg); box-shadow: 10px 8px #122e23; background: repeating-linear-gradient(90deg, #e1f4dd50 0 1px, transparent 1px 18px), repeating-linear-gradient(#e1f4dd50 0 1px, transparent 1px 18px), #29523d; }
 .catalog-goal i { position: absolute; width: 22px; aspect-ratio: 1; border: 2px solid #d6ff9c; outline: 3px solid #bbf78666; outline-offset: 3px; border-radius: 50%; }
@@ -178,7 +184,7 @@ select { appearance: none; padding-right: 35px; background: linear-gradient(45de
   .intro h1 { font-size: clamp(2.9rem, 9.6vw, 4.6rem); }
   .intro p { font-size: .95rem; }
   .game-grid { grid-template-columns: 1fr; gap: 14px; }
-  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .catalog-grid { gap: 14px; }
   .panel { border-radius: 13px; }
   .panel-heading { min-height: 53px; padding-inline: 13px; }
   .options-content { padding-inline: 13px; }

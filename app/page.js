@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { CircleDot, Crosshair, Grid2X2, Grid3X3, Play } from "lucide-react";
+import { CircleDot, Crosshair, Grid2X2, Grid3X3, Play, Type } from "lucide-react";
 import { Ball, SiteFooter, SiteHeader } from "./site-chrome";
 
 const games = [
+  { id: "stop-futbolero", title: "Stop Futbolero", description: "Sortea una letra y completa las categorías con nombres del fútbol.", icon: Type },
   { id: "penaltis", title: "Tanda de penaltis", description: "Dos equipos, un portero automático y una tanda para decidir quién gana.", icon: Crosshair },
   { id: "ruleta", title: "Ruleta de fútbol", description: "Sortea equipos o jugadores con tu propia lista y arma el once en la pizarra 4-3-3.", icon: CircleDot },
   { id: "bingo", title: "Bingo de fútbol", description: "Llena tu cartón con 16 futbolistas y sortea condiciones que pondrán a prueba tu selección.", icon: Grid3X3 },
@@ -12,6 +13,7 @@ const artwork = {
   penaltis: <><div className="catalog-goal"><i /><i /><i /></div><span className="catalog-ball"><Ball size={47} /></span></>,
   ruleta: <div className="catalog-wheel"><span><Ball size={32} /></span></div>,
   bingo: <div className="catalog-bingo-board">{Array.from({ length: 16 }, (_, index) => <i key={index} />)}<span><Ball size={42} /></span></div>,
+  "stop-futbolero": <div className="catalog-stop-tiles"><span>C</span><span>M</span><span>A</span></div>,
 };
 
 export default function Home() {
